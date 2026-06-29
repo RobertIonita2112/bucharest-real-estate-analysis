@@ -111,12 +111,15 @@ Calculated columns include:
 A 3-page interactive Power BI report:
 
 **Page 1 — Market Overview**
+![Market Overview](screenshots/Market_Analysis_2021.PNG)
 City-level KPIs (total listings, median price, avg €/sqm, avg rental yield), Top 10 most expensive vs. Top 10 most affordable neighborhoods, and an interactive Bucharest map.
 
 **Page 2 — Price Drivers**
+![Price Drivers](screenshots/Price_Drivers.PNG)
 What moves price: subway-distance scatter (with trend line), price-by-room-count, median total price by room count, and construction era distribution. Includes context KPIs (avg subway distance, avg build year, median surface, % within 1km of metro).
 
 **Page 3 — Investment Analysis**
+![Investment Analysis](screenshots/Investment_Analysis.PNG)
 The payoff: a table of *underpriced zones* (low price/sqm + close metro), a table of *top rental-yield zones*, KPI cards for best zone yield and fastest payback, and an "Investment Map" scatter showing every zone's position on the price-vs-metro plane.
 
 A shared zone slicer (`Filter by Area`) filters all three pages simultaneously, demonstrating the star-schema model in action.
